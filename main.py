@@ -1,9 +1,9 @@
-"""Late reply excuse: perfect shower reply, brain forwarding it to thumbs three hours later."""
+"""Push v2 after 667/1,981: shower-thumbs was cute but convoluted; too-eager dignity scheduling is instantly relatable."""
 
 import os
 
-TEXT = 'Sorry — I read this, composed a perfect reply in the shower, then spent three hours waiting for my brain to forward it to my thumbs.'
-# gate: <=160, believable late-reply excuse, shower-to-thumbs punch last; verified locally 132/160
+TEXT = 'Sorry — I typed the reply, read it back, decided it sounded too eager, and scheduled my dignity for three hours later.'
+# gate: one line, verified locally 118/160 chars
 
 
 def main() -> None:
