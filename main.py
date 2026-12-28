@@ -1,9 +1,12 @@
-"""Push v2 after 667/1,981: shower-thumbs was cute but convoluted; too-eager dignity scheduling is instantly relatable."""
+"""Sorry I'm Late: the one-line excuse contest: one line.
+
+Push v3 after round2 449/2,953 (v2 dignity scheduling improved from 667), final 19:35 WIB: same dignity joke, compressed to ten-seconds vs three-hours contrast.
+"""
 
 import os
 
-TEXT = 'Sorry — I typed the reply, read it back, decided it sounded too eager, and scheduled my dignity for three hours later.'
-# gate: one line, verified locally 118/160 chars
+TEXT = "Sorry, I typed it in ten seconds, then scheduled my dignity to send it three hours later."
+# gate: one line, verified locally 89/160 chars
 
 
 def main() -> None:
